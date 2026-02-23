@@ -1,0 +1,53 @@
+--credenciasles base de datos:
+usuario: APPRO_01_USER
+pass: @@_APPRO_01_2026_##_@@
+--------------------------------------------------------------------------------------------------
+--borrar base de datos por script de BD:
+USE master;
+GO
+
+IF EXISTS (SELECT name FROM sys.databases WHERE name = 'APPRO_01')
+BEGIN
+    ALTER DATABASE APPRO_01 SET SINGLE_USER WITH ROLLBACK IMMEDIATE;
+    DROP DATABASE APPRO_01;
+END
+GO
+--------------------------------------------------------------------------------------------------
+--Crear migración:
+dotnet ef migrations add InitialCreate --project Infrastructure --startup-project Api
+dotnet ef database update --project Infrastructure --startup-project Api
+--------------------------------------------------------------------------------------------------
+--Remover Migración:
+dotnet ef migrations remove --project Infrastructure --startup-project Api
+--------------------------------------------------------------------------------------------------
+--Actualizar Migracion:
+dotnet ef migrations add AddMembresiasYTipos --project Infrastructure --startup-project Api
+dotnet ef database update --project Infrastructure --startup-project Api
+--------------------------------------------------------------------------------------------------
+--Renombrar tablas de plural a singular:
+dotnet ef migrations add RenameTablesToPlural --project Infrastructure --startup-project Api
+--agregar en el archivo de migracion lkos metodos up y down para hacer el renombrado
+--------------------------------------------------------------------------------------------------
+--crear indices:
+--se deben crear en AppDbContext.cs en el metodo OnModelCreating
+dotnet ef migrations add AddIndexesToAppro01 --project Infrastructure --startup-project Api
+dotnet ef database update --project Infrastructure --startup-project Api
+--------------------------------------------------------------------------------------------------
+-- ================================
+-- INSERTAR TIPOS DE USUARIO
+-- ================================
+
+DECLARE @AdminId UNIQUEIDENTIFIER = NEWID();
+DECLARE @UsuarioId UNIQUEIDENTIFIER = NEWID();
+DECLARE @ProfesionalId UNIQUEIDENTIFIER = NEWID();
+
+INSERT INTO dbo.TipoUsuario (Id, Tipo, Descripcion, Vigente)
+VALUES 
+(@AdminId, 'Administrador', 'Administrador del sistema', 1),
+(@UsuarioId, 'Usuario', 'Usuario común de la plataforma', 1),
+(@ProfesionalId, 'Profesional', 'Profesional que presta servicios', 1);
+
+-- Mostrar los IDs generados
+SELECT * FROM dbo.TipoUsuario;
+--------------------------------------------------------------------------------------------------
+

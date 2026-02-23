@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="Movil" mvid="779effed77c3471aa8aea1187b74d5c7">
+  <java-to-managed>
+    <entry java-name="crc648cab392b112a2d22/MainActivity" managed-name="Movil.MainActivity, Movil" managed-type-token-id="33554441" />
+    <entry java-name="crc648cab392b112a2d22/MainApplication" managed-name="Movil.MainApplication, Movil" managed-type-token-id="33554442" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc648cab392b112a2d22/MainActivity" managed-name="Movil.MainActivity, Movil" managed-type-token-id="33554441" />
+    <entry java-name="crc648cab392b112a2d22/MainApplication" managed-name="Movil.MainApplication, Movil" managed-type-token-id="33554442" />
+  </managed-to-java>
+</api>

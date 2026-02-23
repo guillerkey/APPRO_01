@@ -1,0 +1,22 @@
+---------------------------------------------------------------------------------
+--agregar extensiones:
+--Abre terminal en la raíz de la solución.
+--Entra a la carpeta Infrastructure:  C:\MAUI\APPRO_01\Infrastructure
+
+dotnet add package Microsoft.EntityFrameworkCore
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer
+dotnet add package Microsoft.EntityFrameworkCore.Tools
+---------------------------------------------------------------------------------
+--compilar aplicacion: 
+dotnet build
+---------------------------------------------------------------------------------
+--agregar generacion de hash para JWT
+dotnet add package BCrypt.Net-Next
+---------------------------------------------------------------------------------
+--agregar token
+dotnet add package System.IdentityModel.Tokens.Jwt
+---------------------------------------------------------------------------------
+
+
+
+

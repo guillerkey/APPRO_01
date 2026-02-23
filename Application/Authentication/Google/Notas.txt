@@ -1,0 +1,60 @@
+--------------------------------------------------------------------------------------
+-- AUTENTICACION GOOGLE
+-- Ir a Google Cloud Console  / gui.quinteros.car@gmail.com
+https://console.cloud.google.com/
+
+--Crear Proyecto
+AppProGoogle
+
+-- Ve a: APIs y Servicios 
+	→ Credenciales 
+		-> CREAR CREDENCIALES 
+			-> ID de cliente de OAuth
+				-> Configurar pantalla de consentimiento
+					-->Crear
+						-->AuthGoogleWeb
+							https://localhost:7122
+							https://localhost:7122/signin-google
+
+--instalar dependencia
+dotnet add package Google.Apis.Auth
+--------------------------------------------------------------------------------------
+-- AUTENTICACION MICROSOFT
+-- ir al portal / github -> gui.quinteros.car@gmail.com
+https://entra.microsoft.com/#home
+
+-- Ve a Registros de aplicaciones
+	-> Nuevo Registro
+		-> Nombre: APPRO_01_Login_Microsoft
+		-> Tipos de cuentas admitidos: Cuentas en cualquier directorio organizativo y cuentas personales de Microsoft
+		-> URI de redirección (opcional) : Web
+		-> URI de redireccionamiento: https://localhost:7122/signin-microsoft
+			-> Registrar
+
+			Nombre para mostrar				: APPRO_01_Login_Microsoft
+			Id. de aplicación (cliente)		: 3055ca76-e907-40f6-b2f7-9ba68a83aa4c
+			Identificador de objeto			: 6e994574-41cc-4980-8431-68003f4deb9e
+			Id. de directorio (inquilino)	: 71061743-7742-48fb-8fb7-2a17934d83a1
+	
+	-> Certificados y secretos
+		-> Nuevo secreto de cliente
+			-> Descripción: APPRO_01_SECRET
+			-> Expira: 12 meses
+				-> Agregar
+				Valor del secreto	: 2He8Q~yrjU70gR6z2xndh-9aJSZIuaR.icX.rduU
+				Id. de secreto		: 3eb39a98-f85d-42a6-b495-77c54a2ac59b
+				Expira				: 23/2/2027
+
+	-> Habilitar ID tokens
+		->Authentication (Preview)
+			-> pestaña 'Configuración'
+				-> 
+
+
+
+
+
+
+
+
+	

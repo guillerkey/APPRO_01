@@ -1,0 +1,21 @@
+Api            (ASP.NET Core Web API)
+	Controllers,Configuración JWT,Program.cs,Middleware
+Application    (Class Library (.NET 10))
+	Lógica de negocio-->Interfaces,Servicios,DTOs,Casos de uso
+Domain         (Class Library (.NET 10))
+	Entidades de negocio-->Modelos que representan tu base de datos
+Infrastructure (Class Library (.NET 10))
+	Entity Framework-->DbContext,Implementaciones de repositorios,Configuración de SQL Server
+Movil          (.NET MAUI)
+	MAUI + Blazor,Consume la API.,No toca base de datos directamente.	
+Web            (Blazor Web)
+	consume la API.
+------------------------------------------------------------------------------
+--agregar extension google auth
+dotnet add package Google.Apis.Auth
+------------------------------------------------------------------------------
+
+
+
+
+

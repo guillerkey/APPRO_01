@@ -1,0 +1,35 @@
+--------------------------------------------------------------------------
+--instalar extension
+dotnet add package Microsoft.EntityFrameworkCore.Design
+--------------------------------------------------------------------------
+--instalar extension
+dotnet add package Microsoft.AspNetCore.Authentication.JwtBearer
+--------------------------------------------------------------------------
+--correr proyecto por consola
+dotnet run --project Api
+--------------------------------------------------------------------------
+--instalar dependencia para swagger
+dotnet add package Swashbuckle.AspNetCore
+--------------------------------------------------------------------------
+--aceptar el certificado...ejecutar 1 vez!! <--------------------------------------important!
+dotnet dev-certs https --trust
+--------------------------------------------------------------------------
+--agregar atenticacion para swagger
+dotnet add package Microsoft.OpenApi
+--------------------------------------------------------------------------
+--agergar extension
+dotnet add package Microsoft.OpenApi --version 1.6.14
+--------------------------------------------------------------------------
+--para agregar boton authentication en swagger
+dotnet add package Microsoft.AspNetCore.OpenApi
+--------------------------------------------------------------------------
+AuthGoogleWeb: AuthGoogleWeb
+99113145122-p75g0qv4imvnt77jvmakhvup0uocsurv.apps.googleusercontent.com
+--------------------------------------------------------------------------
+
+--------------------------------------------------------------------------
+
+
+
+
+

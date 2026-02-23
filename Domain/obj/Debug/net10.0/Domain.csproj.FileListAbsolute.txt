@@ -1,0 +1,11 @@
+C:\MAUI\APPRO_01\Domain\bin\Debug\net10.0\Domain.deps.json
+C:\MAUI\APPRO_01\Domain\bin\Debug\net10.0\Domain.dll
+C:\MAUI\APPRO_01\Domain\bin\Debug\net10.0\Domain.pdb
+C:\MAUI\APPRO_01\Domain\obj\Debug\net10.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\MAUI\APPRO_01\Domain\obj\Debug\net10.0\Domain.AssemblyInfoInputs.cache
+C:\MAUI\APPRO_01\Domain\obj\Debug\net10.0\Domain.AssemblyInfo.cs
+C:\MAUI\APPRO_01\Domain\obj\Debug\net10.0\Domain.csproj.CoreCompileInputs.cache
+C:\MAUI\APPRO_01\Domain\obj\Debug\net10.0\Domain.dll
+C:\MAUI\APPRO_01\Domain\obj\Debug\net10.0\refint\Domain.dll
+C:\MAUI\APPRO_01\Domain\obj\Debug\net10.0\Domain.pdb
+C:\MAUI\APPRO_01\Domain\obj\Debug\net10.0\ref\Domain.dll

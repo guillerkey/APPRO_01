@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MAUI\\APPRO_01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|c:\\maui\\appro_01\\application\\authentication\\google\\notas.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\authentication\\google\\notas.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|c:\\maui\\appro_01\\api\\documentation\\notas.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|solutionrelative:api\\documentation\\notas.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|c:\\maui\\appro_01\\application\\authentication\\microsoft\\interface\\iauthservicemicrosoft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\authentication\\microsoft\\interface\\iauthservicemicrosoft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|c:\\maui\\appro_01\\application\\authentication\\microsoft\\dto\\authresponsedtomicrosoft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\authentication\\microsoft\\dto\\authresponsedtomicrosoft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\maui\\appro_01\\infrastructure\\authentication\\service\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\authentication\\service\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|c:\\maui\\appro_01\\application\\authentication\\google\\service\\authservicegoogle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\authentication\\google\\service\\authservicegoogle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|c:\\maui\\appro_01\\api\\controllers\\jwt\\authcontrollergoogle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|solutionrelative:api\\controllers\\jwt\\authcontrollergoogle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|c:\\maui\\appro_01\\api\\controllers\\google\\authcontrollergoogle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|solutionrelative:api\\controllers\\google\\authcontrollergoogle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|c:\\maui\\appro_01\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|c:\\maui\\appro_01\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthResponseDtoMicrosoft.cs",
+              "DocumentMoniker": "C:\\MAUI\\APPRO_01\\Application\\Authentication\\Microsoft\\Dto\\AuthResponseDtoMicrosoft.cs",
+              "RelativeDocumentMoniker": "Application\\Authentication\\Microsoft\\Dto\\AuthResponseDtoMicrosoft.cs",
+              "ToolTip": "C:\\MAUI\\APPRO_01\\Application\\Authentication\\Microsoft\\Dto\\AuthResponseDtoMicrosoft.cs",
+              "RelativeToolTip": "Application\\Authentication\\Microsoft\\Dto\\AuthResponseDtoMicrosoft.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T16:55:51.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IAuthServiceMicrosoft.cs",
+              "DocumentMoniker": "C:\\MAUI\\APPRO_01\\Application\\Authentication\\Microsoft\\Interface\\IAuthServiceMicrosoft.cs",
+              "RelativeDocumentMoniker": "Application\\Authentication\\Microsoft\\Interface\\IAuthServiceMicrosoft.cs",
+              "ToolTip": "C:\\MAUI\\APPRO_01\\Application\\Authentication\\Microsoft\\Interface\\IAuthServiceMicrosoft.cs",
+              "RelativeToolTip": "Application\\Authentication\\Microsoft\\Interface\\IAuthServiceMicrosoft.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T16:28:21.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Notas.txt",
+              "DocumentMoniker": "C:\\MAUI\\APPRO_01\\Application\\Authentication\\Google\\Notas.txt",
+              "RelativeDocumentMoniker": "Application\\Authentication\\Google\\Notas.txt",
+              "ToolTip": "C:\\MAUI\\APPRO_01\\Application\\Authentication\\Google\\Notas.txt",
+              "RelativeToolTip": "Application\\Authentication\\Google\\Notas.txt",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAIwCsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-23T16:20:15.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\MAUI\\APPRO_01\\Infrastructure\\Authentication\\Service\\JwtService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Authentication\\Service\\JwtService.cs",
+              "ToolTip": "C:\\MAUI\\APPRO_01\\Infrastructure\\Authentication\\Service\\JwtService.cs",
+              "RelativeToolTip": "Infrastructure\\Authentication\\Service\\JwtService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T16:09:52.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthControllerGoogle.cs",
+              "DocumentMoniker": "C:\\MAUI\\APPRO_01\\Api\\Controllers\\Google\\AuthControllerGoogle.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\Google\\AuthControllerGoogle.cs",
+              "ToolTip": "C:\\MAUI\\APPRO_01\\Api\\Controllers\\Google\\AuthControllerGoogle.cs",
+              "RelativeToolTip": "Api\\Controllers\\Google\\AuthControllerGoogle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T15:41:33.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\MAUI\\APPRO_01\\Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Api\\appsettings.json",
+              "ToolTip": "C:\\MAUI\\APPRO_01\\Api\\appsettings.json",
+              "RelativeToolTip": "Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-23T15:39:10.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\MAUI\\APPRO_01\\Api\\Program.cs",
+              "RelativeDocumentMoniker": "Api\\Program.cs",
+              "ToolTip": "C:\\MAUI\\APPRO_01\\Api\\Program.cs",
+              "RelativeToolTip": "Api\\Program.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAWwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T14:20:16.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Notas.txt",
+              "DocumentMoniker": "C:\\MAUI\\APPRO_01\\Api\\Documentation\\Notas.txt",
+              "RelativeDocumentMoniker": "Api\\Documentation\\Notas.txt",
+              "ToolTip": "C:\\MAUI\\APPRO_01\\Api\\Documentation\\Notas.txt",
+              "RelativeToolTip": "Api\\Documentation\\Notas.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-23T13:42:10.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthControllerGoogle.cs",
+              "DocumentMoniker": "C:\\MAUI\\APPRO_01\\Api\\Controllers\\Jwt\\AuthControllerGoogle.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\Jwt\\AuthControllerGoogle.cs",
+              "ToolTip": "C:\\MAUI\\APPRO_01\\Api\\Controllers\\Jwt\\AuthControllerGoogle.cs",
+              "RelativeToolTip": "Api\\Controllers\\Jwt\\AuthControllerGoogle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T13:28:36.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthServiceGoogle.cs",
+              "DocumentMoniker": "C:\\MAUI\\APPRO_01\\Application\\Authentication\\Google\\Service\\AuthServiceGoogle.cs",
+              "RelativeDocumentMoniker": "Application\\Authentication\\Google\\Service\\AuthServiceGoogle.cs",
+              "ToolTip": "C:\\MAUI\\APPRO_01\\Application\\Authentication\\Google\\Service\\AuthServiceGoogle.cs",
+              "RelativeToolTip": "Application\\Authentication\\Google\\Service\\AuthServiceGoogle.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCAAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:01:05.019Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
